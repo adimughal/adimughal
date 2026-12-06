@@ -47,8 +47,6 @@ adimughal@github:~$ whoami
 ▸ pushed 1 commit(s) to TradePulse-Pro
 ▸ pushed 1 commit(s) to Offplan
 ▸ pushed 1 commit(s) to Airos.PRO
-▸ pushed 1 commit(s) to reops
-▸ pushed 1 commit(s) to Infytech
 ```
 <!--END_SECTION:activity-->
 
