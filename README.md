@@ -48,7 +48,6 @@ adimughal@github:~$ whoami
 ▸ pushed 1 commit(s) to reops
 ▸ pushed 1 commit(s) to Airos.PRO
 ▸ pushed 1 commit(s) to properties-hub
-▸ pushed 1 commit(s) to Offplan
 ```
 <!--END_SECTION:activity-->
 
